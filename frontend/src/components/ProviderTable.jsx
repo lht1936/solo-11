@@ -17,7 +17,9 @@ function ProviderTable({ providers, sortBy, sortOrder, onSort }) {
       '轻量': 'bg-blue-100 text-blue-700',
       '极速': 'bg-green-100 text-green-700',
       '推理': 'bg-orange-100 text-orange-700',
-      '开源旗舰': 'bg-teal-100 text-teal-700'
+      '开源旗舰': 'bg-teal-100 text-teal-700',
+      '开源进阶': 'bg-cyan-100 text-cyan-700',
+      '开源轻量': 'bg-lime-100 text-lime-700'
     }
     return colors[type] || 'bg-gray-100 text-gray-700'
   }
